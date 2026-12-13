@@ -1,0 +1,6 @@
+{
+  "name": "IRONFIT",
+  "description": "Gimnasio de alto rendimiento con equipamiento biométrico, entrenadores certificados y acceso 24/7.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

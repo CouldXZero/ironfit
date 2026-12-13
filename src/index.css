@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Oswald", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --color-obsidian: #0a0a0a;
+  --color-obsidian-deep: #050505;
+  --color-surface: #141416;
+  --color-surface-elevated: #1b1b1f;
+  --color-crimson: #ff003c;
+  --color-crimson-hover: #d90033;
+  --color-volt: #fcee0a;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #0a0a0a;
+    color: #f4f4f5;
+    scroll-padding-top: 84px;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Custom subtle scrollbars for galleries */
+.iron-scroll::-webkit-scrollbar {
+  height: 6px;
+}
+
+.iron-scroll::-webkit-scrollbar-track {
+  background: #141416;
+  border-radius: 9999px;
+}
+
+.iron-scroll::-webkit-scrollbar-thumb {
+  background: #ff003c;
+  border-radius: 9999px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
